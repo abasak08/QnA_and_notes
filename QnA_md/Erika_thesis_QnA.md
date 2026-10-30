@@ -2,7 +2,9 @@
 
 * Thesis by **Erika Cantano-Mur** Published on 2018 NOvA collaboration at Fermilab.
 
+## Chapter 1: Introduction:
 
+* **[Q] Why two-body decay happens to have a discreate energy spectrum whereas for three body decay the spectrum becomes continious, why?**
 ## Chapter 4: $\nu_\mu$ disappearance analysis:
 
 * **[Q] $\nu_\mu$ tracks are pure so why do we need to take hardronic energy into account to identify $\nu_\mu$ CC evernt?**

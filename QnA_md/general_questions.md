@@ -7,7 +7,7 @@
     * *What are the physical significance of this?*
     * *In this context what is the DUNE's physics goal?*
 * **[Q] Can the anomaly observed in $\nu_e$ appearance spectra explained by SNSI model?**
-6. **[Q] Why estimating neutrino mass is so much difficult?**
+* **[Q] Why estimating neutrino mass is so much difficult?**
 * **[Q] If There exists another flavor of neutrino (say, sterile neutrino) woun't be there any lepton number associated with that?**
    * Or this is a concept of lepton number violation.
 * **[Q] How hypercharge comes into play in electromagnetic part of standard model instead of electric charge?**
@@ -20,3 +20,4 @@
     * **There is another important technique is used in LBL experiments, that is to calibrate between the source pulse timinig information and ND, FD operation information. This timing calibation between the source and the detectors allows rectect neutrinos comming from different other sources.**
 
 * **[Q] Why MSW effects peaks at certain range only in high energy range both oscillograms merges together?** 
+* **[Q] How the neutrino is detected in the near and far detector in NOvA?$$$**
