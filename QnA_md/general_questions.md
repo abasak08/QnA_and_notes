@@ -20,4 +20,7 @@
     * **There is another important technique is used in LBL experiments, that is to calibrate between the source pulse timinig information and ND, FD operation information. This timing calibation between the source and the detectors allows rectect neutrinos comming from different other sources.**
 
 * **[Q] Why MSW effects peaks at certain range only in high energy range both oscillograms merges together?** 
-* **[Q] How the neutrino is detected in the near and far detector in NOvA?$$$**
+* **[Q] How the neutrino is detected in the near and far detector in NOvA?**
+    * To detect the neutrino we use charge current process. 
+    * For example consider $\nu_{\mu}$
+* **[Q] Why this many number of parameters exsists in case of oscillation physics in theoritical physics view point?**
